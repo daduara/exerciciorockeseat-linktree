@@ -21,8 +21,8 @@ HTML, CSS, JavaScript
 ## Como rodar
 
 ```sh
-git clone https://github.com/daduara-estudos/rocketseat-devlinks.git
-cd rocketseat-devlinks
+git clone https://github.com/daduara-estudos/agregador-de-links.git
+cd agregador-de-links
 ```
 
 Abra o `index.html` no navegador. Não há build nem dependências.
